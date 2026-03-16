@@ -1,0 +1,14 @@
+C:\Users\Dell\Desktop\C#-March\W2-Day3\hometask\bin\Debug\net10.0\hometask.exe
+C:\Users\Dell\Desktop\C#-March\W2-Day3\hometask\bin\Debug\net10.0\hometask.deps.json
+C:\Users\Dell\Desktop\C#-March\W2-Day3\hometask\bin\Debug\net10.0\hometask.runtimeconfig.json
+C:\Users\Dell\Desktop\C#-March\W2-Day3\hometask\bin\Debug\net10.0\hometask.dll
+C:\Users\Dell\Desktop\C#-March\W2-Day3\hometask\bin\Debug\net10.0\hometask.pdb
+C:\Users\Dell\Desktop\C#-March\W2-Day3\hometask\obj\Debug\net10.0\hometask.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell\Desktop\C#-March\W2-Day3\hometask\obj\Debug\net10.0\hometask.AssemblyInfoInputs.cache
+C:\Users\Dell\Desktop\C#-March\W2-Day3\hometask\obj\Debug\net10.0\hometask.AssemblyInfo.cs
+C:\Users\Dell\Desktop\C#-March\W2-Day3\hometask\obj\Debug\net10.0\hometask.csproj.CoreCompileInputs.cache
+C:\Users\Dell\Desktop\C#-March\W2-Day3\hometask\obj\Debug\net10.0\hometask.dll
+C:\Users\Dell\Desktop\C#-March\W2-Day3\hometask\obj\Debug\net10.0\refint\hometask.dll
+C:\Users\Dell\Desktop\C#-March\W2-Day3\hometask\obj\Debug\net10.0\hometask.pdb
+C:\Users\Dell\Desktop\C#-March\W2-Day3\hometask\obj\Debug\net10.0\hometask.genruntimeconfig.cache
+C:\Users\Dell\Desktop\C#-March\W2-Day3\hometask\obj\Debug\net10.0\ref\hometask.dll
